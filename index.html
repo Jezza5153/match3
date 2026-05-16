@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MA Matcha is a premium matcha storefront concept with artisan sourcing, ritual tools, and scroll-led product storytelling."
+    />
+    <title>MA Matcha | Future Rustic Ceremonial Matcha</title>
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1757582893381-6d1b8674c1f7?auto=format&amp;fit=crop&amp;w=2200&amp;q=80" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="scroll-meter" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand-mark" href="#top" aria-label="MA Matcha home">
+        <span>MA</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#shop">Shop</a>
+        <a href="#origin">Origin</a>
+        <a href="#ritual">Ritual</a>
+        <a href="#reserve">Reserve</a>
+      </nav>
+      <button class="cart-button" type="button" data-cart-toggle aria-label="Open cart">
+        <span>Cart</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero section-dark" aria-labelledby="hero-title" data-hero>
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1757582893381-6d1b8674c1f7?auto=format&amp;fit=crop&amp;w=2200&amp;q=80"
+          alt="Placeholder matcha tin, bowl of matcha powder, bamboo whisk, and tea leaves on stone"
+        />
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-leaf leaf-one" aria-hidden="true"></div>
+        <div class="hero-leaf leaf-two" aria-hidden="true"></div>
+        <div class="hero-leaf leaf-three" aria-hidden="true"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">First harvest concept</p>
+          <h1 id="hero-title">MA Matcha</h1>
+          <p class="hero-copy">
+            Ceremonial matcha shaped for slow mornings, clean energy, and a storefront that feels as considered as the tea.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#shop">Shop the tin</a>
+            <a class="button button-ghost" href="#origin">View origin profile</a>
+          </div>
+        </div>
+        <div class="hero-spec" aria-label="Product summary">
+          <span>30g tin</span>
+          <span>Stone-milled</span>
+          <span>Origin pending</span>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Product signals">
+        <span>Shade-grown tencha</span>
+        <span>Small-batch milling</span>
+        <span>Third-party testing ready</span>
+        <span>Cold-packed shipping</span>
+        <span>One ingredient</span>
+      </section>
+
+      <section class="story-band" aria-labelledby="story-title">
+        <div class="section-kicker reveal">Future rustic by design</div>
+        <div class="story-grid">
+          <div class="story-sticky reveal">
+            <p class="eyebrow">The morning object</p>
+            <h2 id="story-title">A tin that feels quiet, rare, and alive.</h2>
+            <p>
+              The page keeps the product in view while provenance, taste, and ritual build around it. Motion is used like a tea ceremony: measured, clean, and never in the way of buying.
+            </p>
+          </div>
+          <div class="story-stack">
+            <article class="story-panel reveal">
+              <span>01</span>
+              <h3>Provenance before poetry</h3>
+              <p>
+                Buyers compare matcha on source, freshness, color, testing, and taste. This layout puts those proof points near the product instead of burying them in brand fluff.
+              </p>
+            </article>
+            <article class="story-panel reveal">
+              <span>02</span>
+              <h3>Motion with restraint</h3>
+              <p>
+                Scroll reveals, sticky product moments, and the animated harvest graph guide the story without trapping the shopper in a forced cinematic tunnel.
+              </p>
+            </article>
+            <article class="story-panel reveal">
+              <span>03</span>
+              <h3>Commerce stays visible</h3>
+              <p>
+                Price, format, serving count, subscription value, and cart actions are repeated at the moments where curiosity turns into purchase intent.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="shop-section section-light" id="shop" aria-labelledby="shop-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Shop preview</p>
+          <h2 id="shop-title">Launch-ready product blocks.</h2>
+          <p>
+            Placeholder SKUs are staged for the final product lineup, with believable ecommerce choices and clean premium spacing.
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img
+                src="https://images.unsplash.com/photo-1757582893381-6d1b8674c1f7?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"
+                alt="Placeholder ceremonial matcha setting"
+              />
+            </div>
+            <div class="product-copy">
+              <p class="eyebrow">Signature</p>
+              <h3>Ceremonial Tin</h3>
+              <p>Vivid green, slow-milled, single-ingredient matcha for straight whisking or iced pours.</p>
+              <div class="product-meta">
+                <span>30 servings</span>
+                <span>$48</span>
+              </div>
+              <button class="button button-dark" type="button" data-add-cart data-product="Ceremonial Tin" data-price="48">
+                Add to cart
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media product-media-alt" aria-hidden="true">
+              <div class="tin-render">
+                <span></span>
+              </div>
+            </div>
+            <div class="product-copy">
+              <p class="eyebrow">Cafe build</p>
+              <h3>Latte Matcha</h3>
+              <p>Balanced matcha body for oat milk, cold foam, and everyday cafe-level lattes.</p>
+              <div class="product-meta">
+                <span>60g pouch</span>
+                <span>$36</span>
+              </div>
+              <button class="button button-dark" type="button" data-add-cart data-product="Latte Matcha" data-price="36">
+                Add to cart
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media product-media-set" aria-hidden="true">
+              <div class="set-render">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="product-copy">
+              <p class="eyebrow">Ritual</p>
+              <h3>Starter Set</h3>
+              <p>Matcha tin, bamboo whisk, chashaku, and stone-toned bowl for the first pour.</p>
+              <div class="product-meta">
+                <span>4-piece kit</span>
+                <span>$88</span>
+              </div>
+              <button class="button button-dark" type="button" data-add-cart data-product="Starter Set" data-price="88">
+                Add to cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="origin-section section-dark" id="origin" aria-labelledby="origin-title" data-chart-section>
+        <div class="origin-layout">
+          <div class="origin-copy reveal">
+            <p class="eyebrow">Harvest intelligence</p>
+            <h2 id="origin-title">The origin graph should feel collectible.</h2>
+            <p>
+              Competitors explain sourcing with paragraphs. This concept turns the same trust signals into a living profile: freshness, umami, shade, texture, and testing status in one premium view.
+            </p>
+            <div class="origin-metrics" aria-label="Origin metrics">
+              <span><strong>21</strong> shade days</span>
+              <span><strong>6h</strong> mill window</span>
+              <span><strong>1</strong> ingredient</span>
+            </div>
+          </div>
+
+          <div class="chart-wrap reveal" aria-label="Animated matcha origin graph">
+            <div class="chart-topline">
+              <span>Batch MA-01</span>
+              <span>Profile pending final product</span>
+            </div>
+            <svg class="origin-chart" viewBox="0 0 920 430" role="img" aria-labelledby="chart-title chart-desc">
+              <title id="chart-title">Matcha origin profile chart</title>
+              <desc id="chart-desc">
+                A stylized chart comparing umami, sweetness, texture, aroma, color, and finish for a placeholder matcha batch.
+              </desc>
+              <defs>
+                <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#b9dd57" stop-opacity="0.62" />
+                  <stop offset="100%" stop-color="#b9dd57" stop-opacity="0" />
+                </linearGradient>
+                <filter id="chartGlow">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <g class="chart-grid" aria-hidden="true">
+                <path d="M68 50H852" />
+                <path d="M68 120H852" />
+                <path d="M68 190H852" />
+                <path d="M68 260H852" />
+                <path d="M68 330H852" />
+                <path d="M68 400H852" />
+              </g>
+              <path
+                class="chart-area"
+                d="M68 340 C150 270 188 252 240 238 C318 216 364 132 430 132 C502 132 538 218 598 203 C682 181 719 92 852 72 L852 400 L68 400 Z"
+              />
+              <path
+                class="chart-line"
+                pathLength="100"
+                d="M68 340 C150 270 188 252 240 238 C318 216 364 132 430 132 C502 132 538 218 598 203 C682 181 719 92 852 72"
+              />
+              <g class="chart-points" aria-hidden="true">
+                <circle cx="68" cy="340" r="7" />
+                <circle cx="240" cy="238" r="7" />
+                <circle cx="430" cy="132" r="7" />
+                <circle cx="598" cy="203" r="7" />
+                <circle cx="852" cy="72" r="7" />
+              </g>
+              <g class="chart-labels">
+                <text x="68" y="414">Fresh</text>
+                <text x="214" y="414">Sweet</text>
+                <text x="392" y="414">Umami</text>
+                <text x="568" y="414">Silk</text>
+                <text x="807" y="414">Glow</text>
+              </g>
+            </svg>
+            <div class="profile-bars" aria-label="Tasting profile">
+              <span style="--score: 92"><strong>Umami</strong></span>
+              <span style="--score: 86"><strong>Sweetness</strong></span>
+              <span style="--score: 94"><strong>Color</strong></span>
+              <span style="--score: 78"><strong>Finish</strong></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ritual-section section-stone" id="ritual" aria-labelledby="ritual-title">
+        <div class="ritual-rail reveal">
+          <p class="eyebrow">Preparation</p>
+          <h2 id="ritual-title">Three moves, cafe finish.</h2>
+        </div>
+        <div class="ritual-steps">
+          <article class="ritual-step reveal">
+            <span>01</span>
+            <h3>Sift</h3>
+            <p>Use 2g matcha. Break the powder into a soft mineral-fine layer before water touches it.</p>
+          </article>
+          <article class="ritual-step reveal">
+            <span>02</span>
+            <h3>Bloom</h3>
+            <p>Add 70-80 ml water around 175 F. The first pour should smell grassy, sweet, and clean.</p>
+          </article>
+          <article class="ritual-step reveal">
+            <span>03</span>
+            <h3>Whisk</h3>
+            <p>Move fast in a tight M shape for 15 seconds, then pour over ice, milk, or nothing at all.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="proof-section section-light" aria-labelledby="proof-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Why it converts</p>
+          <h2 id="proof-title">Premium proof without shouting.</h2>
+        </div>
+        <div class="proof-grid">
+          <article class="proof-item reveal">
+            <h3>Freshness language</h3>
+            <p>Mill date, serving count, and storage notes answer the questions serious matcha buyers actually ask.</p>
+          </article>
+          <article class="proof-item reveal">
+            <h3>Testing-ready claims</h3>
+            <p>There is a visible place for heavy metal, pesticide, and radiation testing once certificates are confirmed.</p>
+          </article>
+          <article class="proof-item reveal">
+            <h3>Subscription clarity</h3>
+            <p>Recurring purchase is positioned as freshness and savings, not a hidden commitment.</p>
+          </article>
+          <article class="proof-item reveal">
+            <h3>Ritual confidence</h3>
+            <p>Preparation is simple enough for new drinkers and specific enough for people who already know good tea.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reserve-section section-dark" id="reserve" aria-labelledby="reserve-title">
+        <div class="reserve-layout">
+          <div class="reserve-content reveal">
+            <p class="eyebrow">Launch offer</p>
+            <h2 id="reserve-title">Reserve the first drop.</h2>
+            <p>
+              A premium storefront should make the product feel scarce, not confusing. This block is ready for preorder, waitlist, or live checkout.
+            </p>
+          </div>
+          <form class="reserve-form reveal" action="#" data-reserve-form>
+            <label for="email">Email</label>
+            <div class="field-row">
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <button class="button button-primary" type="submit">Join waitlist</button>
+            </div>
+            <p class="form-note" data-form-note>First harvest notes and launch access only.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" data-cart-drawer aria-label="Cart" aria-hidden="true">
+      <div class="cart-panel">
+        <div class="cart-head">
+          <h2>Cart</h2>
+          <button type="button" class="icon-button" data-cart-close aria-label="Close cart">x</button>
+        </div>
+        <div class="cart-items" data-cart-items>
+          <p>Your ritual starts with a tin.</p>
+        </div>
+        <div class="cart-total">
+          <span>Total</span>
+          <strong data-cart-total>$0</strong>
+        </div>
+        <button class="button button-primary cart-checkout" type="button">Checkout preview</button>
+      </div>
+    </aside>
+
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>MA Matcha</span>
+        <span>Premium storefront concept</span>
+      </div>
+    </footer>
+  </body>
+</html>

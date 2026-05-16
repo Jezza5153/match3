@@ -1,6 +1,6 @@
 # MA Matcha Storefront Concept
 
-Premium scroll-led matcha webshop concept with a local placeholder product image, animated origin graph, product cards, cart drawer, and waitlist form.
+Premium scroll-led matcha webshop concept with an external placeholder product image, animated origin graph, product cards, cart drawer, and waitlist form.
 
 ## Research Notes
 
@@ -14,7 +14,7 @@ Premium scroll-led matcha webshop concept with a local placeholder product image
 - `index.html` - storefront structure and content
 - `styles.css` - premium future-rustic visual system and responsive layout
 - `script.js` - scroll effects, animated chart, cart drawer, and waitlist interaction
-- `assets/placeholder-matcha-product.jpg` - temporary generated product image
+- External Unsplash placeholder image - temporary visual until the final product is confirmed
 
 ## Run
 
